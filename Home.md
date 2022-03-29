@@ -5,6 +5,7 @@
 *Validates message header is less than hardcoded 72 chars.
 *Validates second line is blank to separate message header from body
 *Performs Junit testing with coverage of 86%
+*Git hook script that executes java program in src/main/resources
 
 
 # Plans
