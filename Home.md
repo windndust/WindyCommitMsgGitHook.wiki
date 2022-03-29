@@ -14,6 +14,6 @@
 * Input git config arguments into java main so header length and body length can be configurable. 
 
 
-#Far out Plan
+# Far out Plan
 
-*Installation script to place Git Hook into many git projects automatically
+* Installation script to place Git Hook into many git projects automatically
